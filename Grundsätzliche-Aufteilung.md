@@ -12,9 +12,8 @@ CSS:
 - Rakete 
 - Planeten
 
-M V C
-
-Für das Spiel Controller, 
-
+1) Anpassen der View.html.php
+2) Anpassten der tmpl/default.php und beginn der Ausgabe - Einbinden der CSS und der JS Datei.
+3) Übersicht der Spiele und Verlinkung des Spiels Rakete-in
 
 
